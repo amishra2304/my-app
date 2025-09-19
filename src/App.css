@@ -23,6 +23,54 @@
   font-size: calc(10px + 2vmin);
   color: white;
 }
+/* Navbar Styles */
+.navbar-custom {
+  background: linear-gradient(90deg, #1e3c72, #2a5298); /* Nice blue gradient */
+  padding: 0.8rem 2rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.navbar-custom .navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.navbar-custom .navbar-brand:hover {
+  color: #ffdd57; /* Yellow accent on hover */
+}
+
+.navbar-custom .nav-link {
+  color: #f1f1f1;
+  margin-left: 1.2rem;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.2s;
+}
+
+.navbar-custom .nav-link:hover {
+  color: #ffdd57; /* Yellow accent */
+  transform: translateY(-2px); /* Small lift effect */
+}
+
+.navbar-custom .nav-link.active {
+  color: #ffdd57; /* Active link highlighted */
+}
+
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1); /* Makes toggler white */
+}
+
 
 .App-link {
   color: #61dafb;
@@ -36,3 +84,79 @@
     transform: rotate(360deg);
   }
 }
+.navbar-pastel {
+  background: #fdfdfd;
+  border-bottom: 2px solid #e0e0e0;
+  padding: 0.8rem 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.navbar-pastel .navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #6a5acd; /* soft purple */
+  transition: color 0.3s ease;
+}
+
+.navbar-pastel .navbar-brand:hover {
+  color: #ff69b4; /* pastel pink */
+}
+
+.navbar-pastel .nav-link {
+  color: #444;
+  margin-left: 1.2rem;
+  font-weight: 500;
+  transition: color 0.3s ease, background 0.3s;
+  border-radius: 6px;
+  padding: 6px 12px;
+}
+
+.navbar-pastel .nav-link:hover {
+  color: #fff;
+  background: #6a5acd;
+}
+
+.navbar-pastel .nav-link.active {
+  background: #ff69b4;
+  color: #fff;
+}
+.navbar-pastel .navbar-toggler {
+  border: none;
+}
+.navbar-pastel .navbar-toggler:focus {
+  box-shadow: none;
+}
+.navbar-pastel .navbar-toggler-icon {
+  /* purple 3-line icon */
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%236a5acd' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+.inputText {
+  display: block;
+  margin: 20px auto;     /* centers horizontally */
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  width: 60%;
+  max-width: 500px;
+}
+
+.convertText {
+  display: block;
+  margin: 0 auto;        /* centers horizontally */
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #007BFF;   /* blue */
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.convertText:hover {
+  background-color: #0056b3;   /* darker blue on hover */
+}
+
+

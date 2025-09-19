@@ -1,0 +1,55 @@
+.navbar-custom {
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Brand */
+.navbar-custom .navbar-brand {
+  color: white !important;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+/* Links */
+.navbar-custom .nav-link {
+  color: white !important;
+  margin-right: 1rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.navbar-custom .nav-link:hover {
+  color: #ffe066 !important;
+}
+.navbar-custom .nav-link.active {
+  color: #ffe066 !important;
+  border-bottom: 2px solid #ffe066;
+}
+
+/* Search bar */
+.navbar-custom .search-input {
+  border-radius: 2rem;
+  border: none;
+  padding: 0.35rem 1rem;
+}
+.navbar-custom .search-btn {
+  border-radius: 2rem;
+  background: white;
+  color: #764ba2;
+  border: none;
+  padding: 0.35rem 1rem;
+}
+.navbar-custom .search-btn:hover {
+  background: #764ba2;
+  color: white;
+}
+
+.container-fluid{
+  display: flex;
+  justify-content: space-between;
+}
+.nav-box{
+   display: flex;
+  justify-content: space-between;
+}
